@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">		
+<listeners>
+<listener class-name="pom.rsa.Listeners"/>
+</listeners>	
+  <test name="Submit Order Test">
+    <classes>
+      <class name="pom.rsa.SubmitorderTest"/>
+     
+    </classes>
+  </test> <!-- Test -->
+
+
+  <test name="Error Validations Test">
+    <classes>
+      <class name="pom.rsa.ErrorValidationTest"/>
+     
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
